@@ -1,0 +1,14 @@
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\bin\Debug\net8.0\Bucles.exe
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\bin\Debug\net8.0\Bucles.deps.json
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\bin\Debug\net8.0\Bucles.runtimeconfig.json
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\bin\Debug\net8.0\Bucles.dll
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\bin\Debug\net8.0\Bucles.pdb
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\obj\Debug\net8.0\Bucles.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\obj\Debug\net8.0\Bucles.AssemblyInfoInputs.cache
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\obj\Debug\net8.0\Bucles.AssemblyInfo.cs
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\obj\Debug\net8.0\Bucles.csproj.CoreCompileInputs.cache
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\obj\Debug\net8.0\Bucles.dll
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\obj\Debug\net8.0\refint\Bucles.dll
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\obj\Debug\net8.0\Bucles.pdb
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\obj\Debug\net8.0\Bucles.genruntimeconfig.cache
+D:\Sauret\Estudios\Desarrollo de Sofware IFTS\1er Cuatrimestre\Tecnicas de Programación\TPs\Proyectos\ConsoleApp_TP1\Bucles\obj\Debug\net8.0\ref\Bucles.dll
